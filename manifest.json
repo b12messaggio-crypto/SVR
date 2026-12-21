@@ -1,9 +1,9 @@
 {
+  "game": "SVR",
   "version": "1.0.0",
-  "game": "Le Phare",
-  "downloadUrl": "https://github.com/b12messaggio-crypto/SVR?utm_source=chatgpt.com#svr",
+  "platform": "windows",
+  "downloadUrl": "https://raw.githubusercontent.com/b12messaggio-crypto/SVR/main/manifest.json",
   "changelog": [
-    "Première version de Le Phare"
+    "Version initiale de Le Phare"
   ]
 }
-
