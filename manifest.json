@@ -3,7 +3,7 @@
   "game": "Le Phare",
   "version": "1.0.0",
   "platform": "windows",
-  "downloadUrl": "https://raw.githubusercontent.com/b12messaggio-crypto/SVR/main/manifest.json",
+  "downloadUrl": "https://github.com/b12messaggio-crypto/SVR/releases/download/v1.0.0/LePhare-1.0.0.zip",
   "changelog": [
     "Première version publique de Le Phare",
     "Ajout du launcher Windows",
