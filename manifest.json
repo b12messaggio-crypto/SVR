@@ -3,5 +3,5 @@
   "version": "1.0.0",
   "url": "https://github.com/b12messaggio-crypto/SVR/releases/download/v1.0.0/LePhare-1.0.0.zip",
   "sha256": "9fadb8f4de99966f2362552c797edf415c50ce52fb720a37bca8134cc67a72b7",
-  "exe": "LePhare.exe"
+  "exe": "LePhare-win32-x64/LePhare.exe"
 }
