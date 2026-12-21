@@ -1,9 +1,12 @@
+
 {
-  "game": "SVR",
+  "game": "Le Phare",
   "version": "1.0.0",
   "platform": "windows",
   "downloadUrl": "https://raw.githubusercontent.com/b12messaggio-crypto/SVR/main/manifest.json",
   "changelog": [
-    "Version initiale de Le Phare"
+    "Première version publique de Le Phare",
+    "Ajout du launcher Windows",
+    "Version initiale du jeu"
   ]
 }
